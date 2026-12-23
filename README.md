@@ -35,15 +35,10 @@ Professional certificates include **Microsoft Generative AI Engineering**, **Goo
   <tr>
     <td width="50%"><a href="https://github.com/ompatil0007/om-patil-portfolio"><img src="./assets/portfolio.svg" alt="Portfolio — Next.js site with particle sphere" width="100%"/></a></td>
     <td width="50%" valign="top">
-
-### 🔬 Also building / researching
-
-**UrbanPlanAI** — a 7-model hybrid ML pipeline over 50 Indian cities with a custom *Survival Difficulty Metric*; IEEE-format paper in progress.
-
-**Dual-hybrid agentic RAG** — a 6-agent pipeline combining dense-vector and vectorless retrieval, with cited answers.
-
-*(Research builds — no public repo yet.)*
-
+      <h3>🔬 Also building / researching</h3>
+      <p><strong>UrbanPlanAI</strong> — a 7-model hybrid ML pipeline over 50 Indian cities with a custom <em>Survival Difficulty Metric</em>; IEEE-format paper in progress.</p>
+      <p><strong>Dual-hybrid agentic RAG</strong> — a 6-agent pipeline combining dense-vector and vectorless retrieval, with cited answers.</p>
+      <p><em>(Research builds — no public repo yet.)</em></p>
     </td>
   </tr>
 </table>
